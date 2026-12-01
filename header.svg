@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" role="img" aria-labelledby="title desc">
+  <title id="title">Inrosso — Computer Science and Software Engineering</title>
+  <desc id="desc">A dark violet and blue night sky with softly glowing stars and a few shooting stars around the Inrosso title.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D1117"/>
+      <stop offset="0.58" stop-color="#111126"/>
+      <stop offset="1" stop-color="#16103A"/>
+    </linearGradient>
+    <linearGradient id="titleGradient" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#DDD6FE"/>
+      <stop offset="0.48" stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#93C5FD"/>
+    </linearGradient>
+    <linearGradient id="meteor" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7C3AED" stop-opacity="0"/>
+      <stop offset="0.62" stop-color="#A78BFA" stop-opacity="0.48"/>
+      <stop offset="1" stop-color="#E0E7FF" stop-opacity="0.95"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#6366F1" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+  </defs>
+
+  <rect width="1000" height="280" rx="20" fill="url(#bg)"/>
+  <ellipse cx="500" cy="126" rx="360" ry="155" fill="url(#glow)"/>
+
+  <!-- Fine, quiet star field -->
+  <g fill="#C4B5FD">
+    <circle cx="74" cy="60" r="1.7" opacity=".8"/>
+    <circle cx="145" cy="206" r="1.2" opacity=".55"/>
+    <circle cx="224" cy="88" r="1.1" opacity=".5"/>
+    <circle cx="314" cy="42" r="1.4" opacity=".62"/>
+    <circle cx="402" cy="225" r="1.1" opacity=".42"/>
+    <circle cx="590" cy="47" r="1.2" opacity=".55"/>
+    <circle cx="688" cy="225" r="1.5" opacity=".55"/>
+    <circle cx="786" cy="61" r="1.1" opacity=".5"/>
+    <circle cx="874" cy="190" r="1.6" opacity=".7"/>
+    <circle cx="932" cy="83" r="1.2" opacity=".55"/>
+    <circle cx="954" cy="225" r="1.1" opacity=".45"/>
+  </g>
+
+  <!-- Four-point stars -->
+  <g fill="#DDD6FE">
+    <path d="M0 -10 C1.7 -2 2 -1.7 10 0 C2 1.7 1.7 2 0 10 C-1.7 2 -2 1.7 -10 0 C-2 -1.7 -1.7 -2 0 -10Z" transform="translate(112 132)" opacity=".82">
+      <animate attributeName="opacity" values=".28;.95;.28" dur="3.8s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0 -8 C1.3 -1.8 1.8 -1.3 8 0 C1.8 1.3 1.3 1.8 0 8 C-1.3 1.8 -1.8 1.3 -8 0 C-1.8 -1.3 -1.3 -1.8 0 -8Z" transform="translate(260 178)" fill="#A78BFA" opacity=".7">
+      <animate attributeName="opacity" values=".2;.85;.2" dur="4.7s" begin=".8s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0 -11 C1.8 -2.2 2.2 -1.8 11 0 C2.2 1.8 1.8 2.2 0 11 C-1.8 2.2 -2.2 1.8 -11 0 C-2.2 -1.8 -1.8 -2.2 0 -11Z" transform="translate(842 113)" opacity=".8">
+      <animate attributeName="opacity" values=".25;1;.25" dur="4.2s" begin="1.1s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0 -7 C1.2 -1.6 1.6 -1.2 7 0 C1.6 1.2 1.2 1.6 0 7 C-1.2 1.6 -1.6 1.2 -7 0 C-1.6 -1.2 -1.2 -1.6 0 -7Z" transform="translate(906 48)" fill="#93C5FD" opacity=".75">
+      <animate attributeName="opacity" values=".2;.9;.2" dur="3.3s" begin=".3s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0 -6 C1 -1.4 1.4 -1 6 0 C1.4 1 1 1.4 0 6 C-1 1.4 -1.4 1  -6 0 C-1.4 -1 -1 -1.4 0 -6Z" transform="translate(72 232)" fill="#93C5FD" opacity=".68">
+      <animate attributeName="opacity" values=".2;.8;.2" dur="5s" begin="1.5s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- A few restrained shooting-star glints -->
+  <g fill="none" stroke="url(#meteor)" stroke-linecap="round">
+    <path d="M36 98 L112 72" stroke-width="1.8" opacity=".75">
+      <animate attributeName="opacity" values="0;.85;0" dur="5.8s" begin=".4s" repeatCount="indefinite"/>
+    </path>
+    <path d="M886 155 L962 128" stroke-width="1.6" opacity=".7">
+      <animate attributeName="opacity" values="0;.8;0" dur="6.4s" begin="2s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <g fill="#EDE9FE" filter="url(#softGlow)" opacity=".65">
+    <circle cx="112" cy="72" r="2"/>
+    <circle cx="962" cy="128" r="1.8"/>
+  </g>
+
+  <text x="500" y="132" text-anchor="middle" fill="url(#titleGradient)" font-family="Segoe UI, Arial, sans-serif" font-size="78" font-weight="800" letter-spacing="7">INROSSO</text>
+  <path d="M360 155 H640" stroke="url(#titleGradient)" stroke-width="1.4" stroke-linecap="round" opacity=".68"/>
+  <text x="500" y="190" text-anchor="middle" fill="#E5E1F7" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="2.8">COMPUTER SCIENCE STUDENT  ·  SOFTWARE ENGINEERING</text>
+  <text x="500" y="222" text-anchor="middle" fill="#9B96C2" font-family="Consolas, Menlo, monospace" font-size="12" letter-spacing="2">SOFTWARE TESTING  ·  C++  ·  PYTHON &amp; ML  ·  SQL / POSTGRESQL</text>
+</svg>

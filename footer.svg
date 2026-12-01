@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="170" viewBox="0 0 1000 170" role="img" aria-labelledby="title desc">
+  <title id="title">Thanks for visiting</title>
+  <desc id="desc">A quiet violet night sky with falling star glints above a dark, crystal-like meadow.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#111126"/>
+      <stop offset="1" stop-color="#0D1117"/>
+    </linearGradient>
+    <linearGradient id="horizon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7C3AED" stop-opacity="0"/>
+      <stop offset=".48" stop-color="#A78BFA" stop-opacity=".65"/>
+      <stop offset="1" stop-color="#3B82F6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fallingStar" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7C3AED" stop-opacity="0"/>
+      <stop offset=".68" stop-color="#A78BFA" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#E0E7FF" stop-opacity=".95"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1000" height="170" rx="16" fill="url(#bg)"/>
+  <path d="M0 126 C180 117 285 132 430 122 S720 118 1000 125" fill="none" stroke="url(#horizon)" stroke-width="1.1" opacity=".65"/>
+
+  <!-- Falling glints -->
+  <g fill="none" stroke="url(#fallingStar)" stroke-linecap="round">
+    <path d="M120 18 L158 55" stroke-width="1.5" opacity=".7">
+      <animate attributeName="opacity" values="0;.8;0" dur="5.6s" begin=".4s" repeatCount="indefinite"/>
+    </path>
+    <path d="M780 12 L824 55" stroke-width="1.7" opacity=".75">
+      <animate attributeName="opacity" values="0;.9;0" dur="6.2s" begin="1.6s" repeatCount="indefinite"/>
+    </path>
+    <path d="M910 47 L943 79" stroke-width="1.2" opacity=".6">
+      <animate attributeName="opacity" values="0;.75;0" dur="5s" begin="2.4s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <g fill="#DDD6FE">
+    <path d="M0 -6 C1 -1.5 1.5 -1 6 0 C1.5 1 1 1.5 0 6 C-1 1.5 -1.5 1 -6 0 C-1.5 -1 -1 -1.5 0 -6Z" transform="translate(158 55)" opacity=".8">
+      <animate attributeName="opacity" values=".15;.9;.15" dur="3.8s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0 -7 C1.1 -1.7 1.7 -1.1 7 0 C1.7 1.1 1.1 1.7 0 7 C-1.1 1.7 -1.7 1.1 -7 0 C-1.7 -1.1 -1.1 -1.7 0 -7Z" transform="translate(824 55)" fill="#93C5FD" opacity=".78">
+      <animate attributeName="opacity" values=".2;1;.2" dur="4.4s" begin=".7s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Distant, dark crystal-grass silhouettes -->
+  <g fill="#11162A" opacity=".92">
+    <path d="M0 170 L0 139 L16 126 L22 148 L39 119 L44 151 L62 133 L68 170Z"/>
+    <path d="M54 170 L68 143 L77 153 L91 119 L98 155 L111 137 L123 170Z"/>
+    <path d="M850 170 L862 145 L873 155 L887 122 L895 151 L911 132 L923 170Z"/>
+    <path d="M914 170 L928 142 L940 153 L955 116 L964 150 L979 130 L1000 145 L1000 170Z"/>
+  </g>
+  <g fill="none" stroke="#242044" stroke-width="1.5" stroke-linecap="round" opacity=".9">
+    <path d="M130 170 Q120 145 108 137 M130 170 Q139 145 151 137 M130 170 Q126 143 129 126"/>
+    <path d="M826 170 Q816 145 806 139 M826 170 Q837 145 849 136 M826 170 Q825 144 829 126"/>
+    <path d="M70 170 Q63 152 51 146 M70 170 Q78 151 90 145"/>
+    <path d="M946 170 Q938 150 927 145 M946 170 Q956 151 968 142"/>
+  </g>
+
+  <text x="500" y="111" text-anchor="middle" fill="#B9B2E8" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="3">THANKS FOR STOPPING BY</text>
+  <text x="500" y="132" text-anchor="middle" fill="#77739B" font-family="Consolas, Menlo, monospace" font-size="10" letter-spacing="1.8">KEEP LEARNING  ·  KEEP BUILDING</text>
+</svg>
